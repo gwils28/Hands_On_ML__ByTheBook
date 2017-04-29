@@ -1,0 +1,72 @@
+# Hands-On Machine Learning - *By The Book*
+
+Notebooks Jupyter pédagogiques qui accompagnent la lecture de **Hands-On Machine Learning** (Aurélien Géron, O'Reilly) : cours illustrés, implémentations
+« à la main », expériences et **solutions détaillées de tous les exercices**, chapitre par
+chapitre.
+
+## Objectif et public
+
+Les notebooks sont écrits en français pour un lecteur de **niveau Licence** : algèbre
+linéaire, probabilités et Python de base. Toute notion qui dépasse ce niveau est introduite
+avant d'être utilisée. L'accent est mis sur la **compréhension** plutôt que sur la recette :
+chaque notion suit le même fil.
+
+1. **Le problème** : pourquoi on en a besoin ;
+2. **L'intuition** : une analogie, un petit exemple chiffré, un schéma ;
+3. **La formalisation** : les équations, avec des notations définies ;
+4. **L'expérience** : du code court et une figure qui rend l'idée visible, souvent avec une
+   implémentation NumPy / PyTorch écrite à la main puis comparée à Scikit-Learn ou PyTorch ;
+5. **À retenir** : l'essentiel en deux ou trois phrases.
+
+Les exercices suivent le plan **énoncé reformulé / rappels / solution / vérification
+(expérience ou figure) / à retenir**. Les questions de compréhension sont, elles aussi,
+démontrées par l'expérience dès que c'est possible.
+
+## Organisation du dépôt
+
+```
+notebooks/chXX_<theme>/   cours (chXX_cours_*), exercices (chXX_exercices_*) et compléments
+homl/                     paquet Python : style graphique, schémas, utilitaires et
+                          implémentations « à la main » de chaque chapitre (homl/chXX_*.py)
+tests/                    tests unitaires (pytest) des implémentations
+```
+
+Les figures utilisent la charte graphique de [mon blog](https://gwils28.github.io/charte/) :
+vert mousse en couleur principale, ambre pour les mises en avant, neutres teintés, titres en
+Archivo et texte en IBM Plex (polices sous licence OFL, embarquées dans `homl/fonts`). La
+palette catégorielle a été vérifiée pour les principales formes de daltonisme.
+
+## Installation
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pip install -e .
+jupyter lab
+```
+
+Les jeux de données sont téléchargés à la demande dans `datasets/` (non versionné).
+
+Lancer les tests : `pytest tests/`.
+
+## Avancement
+
+### Partie I - Les fondamentaux du Machine Learning
+
+| Chapitre | Thème | Statut |
+|---|---|---|
+| 1 | Le paysage du Machine Learning | ⏳ |
+| 2 | Un projet de bout en bout | ⏳ |
+| 3 | Classification | ⏳ |
+| 4 | Entraîner des modèles | ⏳ |
+| 5 | Arbres de décision | ⏳ |
+| 6 | Apprentissage d'ensemble et forêts aléatoires | ⏳ |
+| 7 | Réduction de dimension | ⏳ |
+| 8 | Apprentissage non supervisé | ⏳ |
+
+Chaque dossier de chapitre contient un `README.md` qui détaille ses notebooks et ses notions.
+
+## Licence
+
+Code et textes sous licence MIT. Le livre lui-même n'est pas reproduit : les explications et
+les énoncés sont reformulés, et les figures sont produites par les notebooks.
