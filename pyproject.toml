@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "homl"
+version = "1.0.0"
+description = "Outils pédagogiques pour les notebooks Hands-On Machine Learning - By The Book"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["homl*"]
+
+[tool.setuptools.package-data]
+homl = ["fonts/*.ttf", "fonts/OFL.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,12 @@
+joblib
+jupyter
+matplotlib
+nltk
+numpy
+pandas
+pillow
+pytest
+scikit-learn
+scipy
+threadpoolctl
+umap-learn
