@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Texte du livre et sources de travail (non publiés)
+.book/
+.nbsrc/
+
+# Données téléchargées, modèles et sorties temporaires
+datasets/
+models/
+runs/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.log
+.DS_Store
