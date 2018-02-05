@@ -56,7 +56,7 @@ Lancer les tests : `pytest tests/`.
 | Chapitre | Thème | Statut |
 |---|---|---|
 | 1 | [Le paysage du Machine Learning](notebooks/ch01_paysage_du_ml) | ✅ |
-| 2 | Un projet de bout en bout | ⏳ |
+| 2 | [Un projet de bout en bout](notebooks/ch02_projet_de_bout_en_bout) | ✅ |
 | 3 | Classification | ⏳ |
 | 4 | Entraîner des modèles | ⏳ |
 | 5 | Arbres de décision | ⏳ |
