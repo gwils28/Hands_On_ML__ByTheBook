@@ -60,7 +60,7 @@ Lancer les tests : `pytest tests/`.
 | 3 | [Classification](notebooks/ch03_classification) | ✅ |
 | 4 | [Entraîner des modèles](notebooks/ch04_entrainer_des_modeles) | ✅ |
 | 5 | [Arbres de décision](notebooks/ch05_arbres_de_decision) | ✅ |
-| 6 | Apprentissage d'ensemble et forêts aléatoires | ⏳ |
+| 6 | [Apprentissage d'ensemble et forêts aléatoires](notebooks/ch06_ensembles_et_forets_aleatoires) | ✅ |
 | 7 | Réduction de dimension | ⏳ |
 | 8 | Apprentissage non supervisé | ⏳ |
 
