@@ -62,7 +62,7 @@ Lancer les tests : `pytest tests/`.
 | 5 | [Arbres de décision](notebooks/ch05_arbres_de_decision) | ✅ |
 | 6 | [Apprentissage d'ensemble et forêts aléatoires](notebooks/ch06_ensembles_et_forets_aleatoires) | ✅ |
 | 7 | [Réduction de dimension](notebooks/ch07_reduction_de_dimension) | ✅ |
-| 8 | Apprentissage non supervisé | ⏳ |
+| 8 | [Apprentissage non supervisé](notebooks/ch08_apprentissage_non_supervise) | ✅ |
 
 Chaque dossier de chapitre contient un `README.md` qui détaille ses notebooks et ses notions.
 
