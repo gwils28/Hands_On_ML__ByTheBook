@@ -45,7 +45,10 @@ pip install -e .
 jupyter lab
 ```
 
-Les jeux de données sont téléchargés à la demande dans `datasets/` (non versionné).
+Les jeux de données sont téléchargés à la demande dans `datasets/` (non versionné). Les
+chapitres de deep learning tournent sur un GPU grand public (8 Go) : les entraînements sont
+volontairement réduits pour s'exécuter en quelques minutes, et la configuration du livre
+est indiquée en commentaire.
 
 Lancer les tests : `pytest tests/`.
 
@@ -63,6 +66,20 @@ Lancer les tests : `pytest tests/`.
 | 6 | [Apprentissage d'ensemble et forêts aléatoires](notebooks/ch06_ensembles_et_forets_aleatoires) | ✅ |
 | 7 | [Réduction de dimension](notebooks/ch07_reduction_de_dimension) | ✅ |
 | 8 | [Apprentissage non supervisé](notebooks/ch08_apprentissage_non_supervise) | ✅ |
+
+### Partie II - Réseaux de neurones et deep learning
+
+| Chapitre | Thème | Statut |
+|---|---|---|
+| A | [Annexe A : différentiation automatique](notebooks/annexeA_differentiation_automatique) | ✅ |
+| 9 | Introduction aux réseaux de neurones artificiels | ⏳ |
+| 10 | Construire des réseaux de neurones avec PyTorch | ⏳ |
+| 11 | Entraîner des réseaux de neurones profonds | ⏳ |
+| 12 | Vision par ordinateur avec des CNN | ⏳ |
+| 13 | Traiter des séquences avec des RNN et des CNN | ⏳ |
+| 14 | NLP avec des RNN et l'attention | ⏳ |
+| 18 | Autoencodeurs, GAN et modèles de diffusion | ⏳ |
+| 19 | Apprentissage par renforcement | ⏳ |
 
 Chaque dossier de chapitre contient un `README.md` qui détaille ses notebooks et ses notions.
 
