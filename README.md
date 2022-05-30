@@ -73,7 +73,7 @@ Lancer les tests : `pytest tests/`.
 |---|---|---|
 | A | [Annexe A : différentiation automatique](notebooks/annexeA_differentiation_automatique) | ✅ |
 | 9 | [Introduction aux réseaux de neurones artificiels](notebooks/ch09_reseaux_de_neurones_artificiels) | ✅ |
-| 10 | Construire des réseaux de neurones avec PyTorch | ⏳ |
+| 10 | [Construire des réseaux de neurones avec PyTorch](notebooks/ch10_reseaux_avec_pytorch) | ✅ |
 | 11 | Entraîner des réseaux de neurones profonds | ⏳ |
 | 12 | Vision par ordinateur avec des CNN | ⏳ |
 | 13 | Traiter des séquences avec des RNN et des CNN | ⏳ |
