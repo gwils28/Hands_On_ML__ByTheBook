@@ -76,7 +76,7 @@ Lancer les tests : `pytest tests/`.
 | 10 | [Construire des réseaux de neurones avec PyTorch](notebooks/ch10_reseaux_avec_pytorch) | ✅ |
 | 11 | [Entraîner des réseaux de neurones profonds](notebooks/ch11_entrainer_des_reseaux_profonds) | ✅ |
 | 12 | [Vision par ordinateur avec des CNN](notebooks/ch12_vision_par_cnn) | ✅ |
-| 13 | Traiter des séquences avec des RNN et des CNN | ⏳ |
+| 13 | [Traiter des séquences avec des RNN et des CNN](notebooks/ch13_sequences_rnn_et_cnn) | ✅ |
 | 14 | NLP avec des RNN et l'attention | ⏳ |
 | 18 | Autoencodeurs, GAN et modèles de diffusion | ⏳ |
 | 19 | Apprentissage par renforcement | ⏳ |
