@@ -78,7 +78,7 @@ Lancer les tests : `pytest tests/`.
 | 12 | [Vision par ordinateur avec des CNN](notebooks/ch12_vision_par_cnn) | ✅ |
 | 13 | [Traiter des séquences avec des RNN et des CNN](notebooks/ch13_sequences_rnn_et_cnn) | ✅ |
 | 14 | [NLP avec des RNN et l'attention](notebooks/ch14_nlp_rnn_et_attention) | ✅ |
-| 18 | Autoencodeurs, GAN et modèles de diffusion | ⏳ |
+| 18 | [Autoencodeurs, GAN et modèles de diffusion](notebooks/ch18_autoencodeurs_gan_diffusion) | ✅ |
 | 19 | Apprentissage par renforcement | ⏳ |
 
 Chaque dossier de chapitre contient un `README.md` qui détaille ses notebooks et ses notions.
