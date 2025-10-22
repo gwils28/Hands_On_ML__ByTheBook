@@ -1,4 +1,5 @@
 ale-py
+bitsandbytes
 datasets
 gymnasium[box2d]
 gymnasium[classic-control]
@@ -11,9 +12,12 @@ numpy
 opencv-python-headless
 optuna
 pandas
+peft
 pillow
+pyarrow
 pycocotools
 pytest
+safetensors
 scikit-learn
 scipy
 stable-baselines3
