@@ -54,6 +54,12 @@ théorème « pas de repas gratuit », chargement des données `lifesat`) sont d
 - **Ex. 18** - *Train-dev* : grille de diagnostic sur des chiffres inclinés.
 - **Ex. 19** - Régler sur le test : optimisme en fonction du nombre d'essais et de la taille du test.
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch01_complements_2025.ipynb`](ch01_complements_2025.ipynb) | Notions récentes que le chapitre évoque et que les notebooks de cours laissent de côté (architectures et outils apparus après la période couverte par ces notebooks) : voir le notebook. |
+
 ## Notions couvertes
 
 - **Définition** : tâche $T$, expérience $E$, performance $P$ ; jeu d'entraînement, instance, modèle, exactitude.
