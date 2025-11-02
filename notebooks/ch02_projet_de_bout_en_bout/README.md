@@ -41,6 +41,12 @@ croisée) sont dans [`homl/ch02_projet.py`](../../homl/ch02_projet.py), testées
 - **Ex. 6** - `StandardScalerClone` complet : `inverse_transform`, `feature_names_in_`, `get_feature_names_out`, tests et `check_estimator`.
 - **Ex. 7** - Projet complet sur la location de vélos (*Bike Sharing*) : test chronologique, encodage cyclique, référence naïve, `TimeSeriesSplit`, réglage, intervalle de confiance par blocs.
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch02_complements_2025.ipynb`](ch02_complements_2025.ipynb) | Outils récents cités par le chapitre : portails de données et `extractall(filter="data")` (archive piégée), sortie Pandas des transformateurs (`set_output`), `KNNImputer` et `IterativeImputer`, `HalvingRandomSearchCV`, `scipy.stats.bootstrap` (BCa), déploiement sur Vertex AI et MLOps. |
+
 ## Notions du chapitre
 
 Cadrage d'un projet ; pipeline de données ; régression multiple / univariée ; apprentissage par lots ;
