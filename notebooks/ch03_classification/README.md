@@ -24,6 +24,12 @@ Les fonctions réutilisables (chargement de MNIST avec cache, matrice de confusi
 - **Ex. 3** - Titanic : exploration, pipeline de préparation, régression logistique, forêt et SVC par validation croisée à 10 plis, nouvelles caractéristiques (proches à bord, tranche d'âge, titre).
 - **Ex. 4** - Filtre anti-spam sur le corpus public SpamAssassin : structure des courriels, HTML vers texte, transformateurs maison (compteurs de mots, matrice creuse), comparaison de classifieurs par courbes PR, effet des options de prétraitement, test final et hams difficiles.
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch03_complements_2025.ipynb`](ch03_complements_2025.ipynb) | outils récents cités par le livre : `FixedThresholdClassifier`, `TunedThresholdClassifierCV` (exactitude équilibrée, F1, seuil guidé par les coûts), `ConfusionMatrixDisplay`, `PrecisionRecallDisplay`, `RocCurveDisplay`, `fetch_openml(as_frame=...)`, `np.random.default_rng` |
+
 ## Notions
 
 MNIST, `fetch_openml`, classification binaire, `SGDClassifier`, score de décision, validation croisée stratifiée, `cross_val_predict`, `DummyClassifier`, exactitude et classes déséquilibrées, matrice de confusion (TP, FP, FN, TN, erreurs de type I et II), précision, rappel (sensibilité, TPR), F1, F-bêta, seuil de décision, compromis précision/rappel, courbe PR, précision moyenne, ROC, FPR, spécificité, AUC, statistique de Mann-Whitney, probabilités estimées et calibration, classification multiclasse, OvR, OvO, standardisation, analyse des erreurs, normalisation par ligne et par colonne, augmentation de données, classification multilabel, moyennes macro / pondérée / micro, chaîne de classifieurs, classification multioutput, débruitage, sac de mots, racinisation.
