@@ -23,3 +23,11 @@ régression softmax. Les algorithmes sont implémentés à la main en NumPy (mod
 |---|---|
 | [Exercices 1 à 6](ch04_exercices_01-06.ipynb) | Millions de caractéristiques ; échelles différentes ; minima locaux en régression logistique ; les descentes mènent-elles au même modèle ; erreur de validation qui monte ; arrêter les mini-lots à la première hausse |
 | [Exercices 7 à 12](ch04_exercices_07-12.ipynb) | Vitesse et convergence des descentes ; écart entre courbes d'apprentissage ; biais élevé en ridge ; ridge vs lasso vs elastic net ; deux logistiques ou une softmax ; **régression softmax avec early stopping en NumPy pur** |
+
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [Compléments](ch04_complements_2025.ipynb) | Double descente (seuil d'interpolation, solution de norme minimale, effet du nombre de paramètres et d'instances, rôle de la régularisation) et évolutions récentes des API NumPy / Scikit-Learn |
+
+Tous les notebooks s'exécutent sur CPU en quelques secondes à quelques minutes.
