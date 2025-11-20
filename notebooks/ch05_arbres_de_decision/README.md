@@ -29,6 +29,12 @@ Un arbre CART complet est réimplémenté en NumPy (impuretés de Gini, entropie
 - **Ex. 7** - Arbre réglé sur 10 000 lunes bruitées par `GridSearchCV` (`max_leaf_nodes`, `max_depth`, `min_samples_split`) : environ 87 % sur le test ; carte des scores de validation croisée.
 - **Ex. 8** - Forêt faite main : 1 000 arbres sur 100 instances (`ShuffleSplit`), vote majoritaire (`scipy.stats.mode`), gain sur l'arbre réglé, confiance du vote et frontières.
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch05_complements_2025.ipynb`](ch05_complements_2025.ipynb) | outils récents cités par le livre : `load_iris(as_frame=True)` et `feature_names_in_` ; gestion native des valeurs manquantes par les arbres (`missing_go_to_left`, routage des `NaN`, absence informative comparée à l'imputation, régression) |
+
 ## Notions
 
 Arbre de décision, racine, nœud de coupure, feuille, profondeur, Graphviz, chemin de décision, impureté de Gini, entropie de Shannon, arbre binaire, ID3, frontières parallèles aux axes, modèle boîte blanche / boîte noire, apprentissage interprétable, probabilités de classe par feuille, algorithme CART, fonction de coût d'une coupure, seuils candidats, balayage trié, construction récursive, conditions d'arrêt, algorithme glouton, NP-complétude, notation O, complexité de prédiction et d'entraînement, modèle paramétrique / non paramétrique, régularisation (`max_depth`, `max_leaf_nodes`, `max_features`, `min_samples_split`, `min_samples_leaf`, `min_weight_fraction_leaf`, `min_impurity_decrease`, `ccp_alpha`), courbe de validation, élagage, test du khi-deux, p-valeur, élagage coût-complexité, arbre de régression, MSE pondérée, sensibilité à la rotation, PCA, variance élevée, `random_state`, bootstrap, vote majoritaire, forêt aléatoire, valeurs manquantes natives.
