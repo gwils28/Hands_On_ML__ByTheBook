@@ -32,6 +32,12 @@ Les fonctions réutilisables (probabilité exacte du vote majoritaire, votants c
 - **Ex. 8** - Classifieur à vote sur MNIST (20 000 / 10 000 / 10 000 images au lieu de 50 000 / 10 000 / 10 000) : forêt, extra-trees, SVM RBF après ACP, SVM linéaire, MLP, KNN ; corrélation des erreurs, retrait des membres faibles ; vote doux final à 97,6 % sur le test, au-dessus du meilleur membre (97,3 %).
 - **Ex. 9** - Empilement à la main (mélangeur forêt entraîné sur les prédictions du jeu de validation, classes puis probabilités) puis `StackingClassifier` (98,2 % sur le test, avec des membres entraînés sur plus de données).
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch06_complements_2025.ipynb`](ch06_complements_2025.ipynb) | nouveautés de Scikit-Learn postérieures aux autres notebooks : catégories natives des HGB (tri des modalités par gradient moyen, pipeline du livre avec `OrdinalEncoder` et `categorical_features`, comparaison au one-hot, `"from_dtype"`) ; valeurs manquantes gérées nativement par les arbres, forêts aléatoires, extra-trees et HGB ; `early_stopping="auto"`, courbes `train_score_` / `validation_score_`, `max_features` des HGB ; disparition de SAMME.R (et de l'argument `algorithm`) ; écosystème XGBoost, LightGBM, CatBoost, Yggdrasil Decision Forests |
+
 ## Notions
 
 sagesse des foules, ensemble, méthode d'ensemble, apprenant faible et fort, loi des grands nombres, loi binomiale, corrélation des erreurs, vote dur, vote doux, calibration, `VotingClassifier`, bootstrap, bagging, pasting, agrégation (mode, moyenne), biais et variance d'un ensemble, `BaggingClassifier`, `n_jobs`, évaluation hors sac (OOB, `oob_score_`, `oob_decision_function_`), random patches, random subspaces, forêt aléatoire, `max_features`, extra-trees, importance des variables (MDI), importance par permutation, sélection de variables, boosting, AdaBoost, poids des instances, souche de décision, SAMME, taux d'apprentissage, gradient boosting, résidus et pseudo-résidus, GBRT, perte absolue, *shrinkage*, arrêt précoce, gradient boosting stochastique, gradient boosting par histogrammes (HGB), `max_bins`, valeurs manquantes, XGBoost, LightGBM, CatBoost, stacking, mélangeur (*blender*), jeu de mélange, `cross_val_predict`, `StackingClassifier`, `StackingRegressor`, empilement multicouche.
