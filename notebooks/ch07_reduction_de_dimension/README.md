@@ -32,6 +32,12 @@ Les fonctions réutilisables (simulations de la malédiction de la dimension, je
 - **Ex. 9** - MNIST complet : forêt aléatoire et `SGDClassifier`, avec et sans ACP à 95 %, temps et exactitude.
 - **Ex. 10** - Carte t-SNE des 5 000 premières images (chiffres, miniatures), comparaison avec ACP, LLE, MDS, Isomap et UMAP.
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch07_complements_2025.ipynb`](ch07_complements_2025.ipynb) | nouveautés récentes de Scikit-Learn : solveur `covariance_eigh` et nouvelle règle `"auto"` de `PCA` (vitesse, précision), ACP sur matrices creuses sans densifier, nouveaux défauts de `TSNE` (`init="pca"`, `learning_rate="auto"`), `ClassicalMDS` et `MDS(init="classical_mds")` |
+
 ## Notions
 
 malédiction de la dimension, concentration des distances, données clairsemées, projection, sous-espace, variété, apprentissage de variétés, hypothèse de variété, rouleau suisse, ACP, variance préservée, composantes principales, matrice de covariance, vecteurs et valeurs propres, SVD, centrage, ratio de variance expliquée, coude, choix de la dimension par validation croisée, compression, reconstruction, erreur de reconstruction, ACP randomisée, itérations de puissance, ACP incrémentale, `memmap`, angles principaux, projection aléatoire, lemme de Johnson-Lindenstrauss, projection gaussienne, projection creuse, pseudo-inverse, LLE, matrice de Gram, MDS classique et métrique, stress, Isomap, distance géodésique, t-SNE, perplexité, LDA, UMAP, fiabilité (*trustworthiness*), alignement de Procuste.
