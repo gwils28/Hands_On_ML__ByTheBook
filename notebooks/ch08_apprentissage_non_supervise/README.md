@@ -37,6 +37,12 @@ Les fonctions réutilisables (jeux jouets du chapitre, k-means de Lloyd avec his
 - **Ex. 12** - Mélange gaussien : visages générés, densité des images tournées, retournées, assombries.
 - **Ex. 13** - Erreur de reconstruction de la PCA et ses angles morts (l'assombrissement).
 
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [`ch08_complements_2025.ipynb`](ch08_complements_2025.ipynb) | outils récents cités par le livre : `HDBSCAN` (Scikit-Learn 1.3), `SelfTrainingClassifier`, nouveaux défauts de `KMeans` (`n_init="auto"`, `algorithm="lloyd"`, `kmeans_plusplus`), segmentation par couleurs face aux réseaux convolutifs et transformeurs de vision |
+
 ## Notions
 
 apprentissage non supervisé, clustering, détection d'anomalies, détection de nouveauté, estimation de densité, centroïde, k-means (algorithme de Lloyd-Forgy), diagramme de Voronoï, clustering dur et souple, affinité, inertie, optimum local, `n_init`, k-means++, inégalité triangulaire (Elkan), k-means par mini-lots, méthode du coude, coefficient et score de silhouette, diagramme de silhouette, mise à l'échelle, segmentation par couleurs, sémantique et d'instances, quantification des couleurs, prétraitement par clustering, apprentissage semi-supervisé, instances représentatives, propagation des étiquettes, `LabelSpreading`, apprentissage actif, échantillonnage par incertitude, DBSCAN (ε-voisinage, cœur, bordure), clustering agglomératif, dendrogramme, lien (simple, complet, moyen, Ward), matrice de connectivité, BIRCH, mean-shift, bande passante, propagation d'affinité, exemplaire, clustering spectral, mélange gaussien, variable latente, algorithme EM, responsabilités, types de covariance, densité de probabilité, vraisemblance, log-vraisemblance, MLE, MAP, BIC, AIC, mélange gaussien bayésien, Fast-MCD, distance de Mahalanobis, forêt d'isolation, facteur local d'anomalie (LOF), SVM à une classe, erreur de reconstruction.
