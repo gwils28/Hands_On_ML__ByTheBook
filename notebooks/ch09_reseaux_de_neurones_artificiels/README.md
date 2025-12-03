@@ -31,3 +31,13 @@ dérivées, MLP NumPy avec rétropropagation, différences finies, test du taux 
 |---|---|
 | [Exercices 1 à 4](ch09_exercices_01-04.ipynb) | **Réplique locale de TensorFlow Playground** (motifs appris par couche, ReLU vs tanh, minima locaux et taille du réseau, plateaux et gradients par couche, ingénierie des caractéristiques, taux, surapprentissage) ; XOR avec des neurones logiques ; perceptron vs régression logistique (non-séparabilité, trajectoire des poids, généralisation) ; rôle de la sigmoïde (gradients nuls avec des marches) |
 | [Exercices 5 à 10](ch09_exercices_05-10.ipynb) | Trois activations à dessiner ; dimensions d'un MLP 10-50-3 ; couche de sortie selon la tâche (`out_activation_`) ; rétropropagation vs autodiff en mode inverse (mini-moteur d'autodiff, mode direct vs inverse) ; hyperparamètres et remèdes au surapprentissage ; **MLP profond sur CoverType** (recherche aléatoire puis entraînement complet, plus de 93 % sur le test) |
+
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [Compléments](ch09_complements_2025.ipynb) | Assistants conversationnels et nouvelle vague ; modèles de fondation et apprentissage en contexte (expérience *few-shot* avec Qwen2.5-0.5B sur CPU) ; raisonnement pas à pas (*chain of thought*) ; activations GELU / SiLU / SwiGLU ; évolutions des outils (`root_mean_squared_error`, `parser` de `fetch_openml`, `loss` de `MLPRegressor`, *Deep Learning Tuning Playbook*) |
+
+Tous les notebooks s'exécutent sur CPU, de quelques secondes à une dizaine de minutes (l'exercice
+10 entraîne un MLP sur 465 000 parcelles). Fashion-MNIST, California housing et CoverType sont
+téléchargés au premier lancement dans `datasets/`.
