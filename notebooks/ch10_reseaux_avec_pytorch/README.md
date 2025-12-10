@@ -27,3 +27,13 @@ d'évaluation et les helpers de figures du chapitre sont dans le module
 | [Exercices 1 à 5](ch10_exercices_01-05.ipynb) | Ce que PyTorch ajoute à NumPy ; `exp()` contre `exp_()` (mémoire GPU) ; deux façons de créer un tenseur sur GPU ; calculer sans autograd (`no_grad`, `detach`, `inference_mode`) ; prévoir les `RuntimeError` des opérations en place |
 | [Exercices 6 à 10](ch10_exercices_06-10.ipynb) | Formes d'un `Linear(100, 200)` ; étapes de la boucle d'entraînement (et ce que coûte l'oubli de chacune) ; optimiseur créé après `model.to()` ; options de `DataLoader` pour le GPU ; choix d'une perte de classification (gradients, multi-étiquette) |
 | [Exercices 11 à 15](ch10_exercices_11-15.ipynb) | `train()` / `eval()` avec dropout et normalisation par lots ; `trace` contre `script` ; gradient de $\sin(x^2 y)$ ; module `Dense` de deux façons ; **MLP sur CoverType réglé par Optuna (objectif 93 %)** |
+
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [Compléments](ch10_complements_2025.ipynb) | Évolutions récentes : `torch.compile()` (Dynamo, TorchInductor, Triton), TorchScript en maintenance, `torch.load()` sûr par défaut et safetensors, transformations v2 de TorchVision, Keras 3 multi-moteur |
+
+Les cours 1, 3, 5 et 6 et les exercices utilisent le GPU s'il est disponible (le code
+fonctionne aussi sur CPU, plus lentement) ; chaque notebook s'exécute en quelques minutes au
+plus.
