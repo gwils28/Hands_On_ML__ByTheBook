@@ -28,3 +28,14 @@ TorchMetrics.
 |---|---|
 | [Exercices 1 à 5](ch12_exercices_01-05.ipynb) | Avantages d'un CNN sur un réseau dense (expérience à budget de données variable) ; paramètres et mémoire d'un CNN à 3 couches ; cinq parades à un manque de mémoire GPU ; max pooling contre convolution de même stride ; innovations d'AlexNet à ConvNeXt |
 | [Exercices 6 à 10](ch12_exercices_06-10.ipynb) | Réseau entièrement convolutif (conversion d'un CNN MNIST qui lit une bande de chiffres) ; difficulté de la segmentation (borne d'IoU selon le stride) ; **un CNN de zéro à plus de 99,5 % sur MNIST** ; **transfert d'apprentissage complet** (fourmis et abeilles) ; **réglage fin de Mask R-CNN** sur Penn-Fudan (tutoriel PyTorch) |
+
+## Compléments
+
+| Notebook | Contenu |
+|---|---|
+| [Compléments](ch12_complements_2025.ipynb) | Place des CNN face aux Transformers, YOLO récents (v9 et suivants) et bibliothèque Ultralytics (détection, suivi BoT-SORT), coût de la NMS, évolutions récentes de TorchVision (noms de classes de Flowers102, `clamping_mode` des boîtes) |
+
+Les cours 1, 3, 6 et 7, les exercices 1 à 5 et les compléments s'exécutent sur CPU ; les cours
+2, 4 et 5 et les exercices 6 à 10 utilisent le GPU (chacun en quelques minutes). Configurations
+réduites par rapport au livre : ConvNeXt-Tiny au lieu de ConvNeXt-Base pour le transfert, ResNet-34
+à largeurs divisées par 2 sur CIFAR-10 au lieu d'ImageNet.
