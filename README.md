@@ -1,6 +1,7 @@
 # Hands-On Machine Learning - *By The Book*
 
-Notebooks Jupyter pédagogiques qui accompagnent la lecture de **Hands-On Machine Learning** (Aurélien Géron, O'Reilly) : cours illustrés, implémentations
+Notebooks Jupyter pédagogiques qui accompagnent la lecture de **Hands-On Machine Learning
+with Scikit-Learn and PyTorch** (Aurélien Géron, O'Reilly) : cours illustrés, implémentations
 « à la main », expériences et **solutions détaillées de tous les exercices**, chapitre par
 chapitre.
 
@@ -78,10 +79,16 @@ Lancer les tests : `pytest tests/`.
 | 12 | [Vision par ordinateur avec des CNN](notebooks/ch12_vision_par_cnn) | ✅ |
 | 13 | [Traiter des séquences avec des RNN et des CNN](notebooks/ch13_sequences_rnn_et_cnn) | ✅ |
 | 14 | [NLP avec des RNN et l'attention](notebooks/ch14_nlp_rnn_et_attention) | ✅ |
+| 15 | [Transformers pour le NLP et les chatbots](notebooks/ch15_transformers_nlp_et_chatbots) | ✅ |
+| 16 | Transformers pour la vision et le multimodal | ⏳ |
+| 17 | Accélérer les transformers | ⏳ |
 | 18 | [Autoencodeurs, GAN et modèles de diffusion](notebooks/ch18_autoencodeurs_gan_diffusion) | ✅ |
 | 19 | [Apprentissage par renforcement](notebooks/ch19_apprentissage_par_renforcement) | ✅ |
+| B | Annexe B : précision mixte et quantification | ⏳ |
 
 Chaque dossier de chapitre contient un `README.md` qui détaille ses notebooks et ses notions.
+Les notebooks `chXX_complements_2025` couvrent les développements récents abordés par la
+dernière édition du livre (outils et API apparus depuis, nouveaux modèles).
 
 ## Licence
 
