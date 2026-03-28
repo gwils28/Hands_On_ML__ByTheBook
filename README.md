@@ -80,7 +80,7 @@ Lancer les tests : `pytest tests/`.
 | 13 | [Traiter des séquences avec des RNN et des CNN](notebooks/ch13_sequences_rnn_et_cnn) | ✅ |
 | 14 | [NLP avec des RNN et l'attention](notebooks/ch14_nlp_rnn_et_attention) | ✅ |
 | 15 | [Transformers pour le NLP et les chatbots](notebooks/ch15_transformers_nlp_et_chatbots) | ✅ |
-| 16 | Transformers pour la vision et le multimodal | ⏳ |
+| 16 | [Transformers pour la vision et le multimodal](notebooks/ch16_transformers_vision_et_multimodal) | ✅ |
 | 17 | Accélérer les transformers | ⏳ |
 | 18 | [Autoencodeurs, GAN et modèles de diffusion](notebooks/ch18_autoencodeurs_gan_diffusion) | ✅ |
 | 19 | [Apprentissage par renforcement](notebooks/ch19_apprentissage_par_renforcement) | ✅ |
