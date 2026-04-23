@@ -81,7 +81,7 @@ Lancer les tests : `pytest tests/`.
 | 14 | [NLP avec des RNN et l'attention](notebooks/ch14_nlp_rnn_et_attention) | ✅ |
 | 15 | [Transformers pour le NLP et les chatbots](notebooks/ch15_transformers_nlp_et_chatbots) | ✅ |
 | 16 | [Transformers pour la vision et le multimodal](notebooks/ch16_transformers_vision_et_multimodal) | ✅ |
-| 17 | Accélérer les transformers | ⏳ |
+| 17 | [Accélérer les transformers](notebooks/ch17_accelerer_les_transformers) | ✅ |
 | 18 | [Autoencodeurs, GAN et modèles de diffusion](notebooks/ch18_autoencodeurs_gan_diffusion) | ✅ |
 | 19 | [Apprentissage par renforcement](notebooks/ch19_apprentissage_par_renforcement) | ✅ |
 | B | Annexe B : précision mixte et quantification | ⏳ |
