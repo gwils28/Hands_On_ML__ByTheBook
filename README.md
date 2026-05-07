@@ -84,7 +84,7 @@ Lancer les tests : `pytest tests/`.
 | 17 | [Accélérer les transformers](notebooks/ch17_accelerer_les_transformers) | ✅ |
 | 18 | [Autoencodeurs, GAN et modèles de diffusion](notebooks/ch18_autoencodeurs_gan_diffusion) | ✅ |
 | 19 | [Apprentissage par renforcement](notebooks/ch19_apprentissage_par_renforcement) | ✅ |
-| B | Annexe B : précision mixte et quantification | ⏳ |
+| B | [Annexe B : précision mixte et quantification](notebooks/annexeB_precision_mixte_et_quantification) | ✅ |
 
 Chaque dossier de chapitre contient un `README.md` qui détaille ses notebooks et ses notions.
 Les notebooks `chXX_complements_2025` couvrent les développements récents abordés par la
